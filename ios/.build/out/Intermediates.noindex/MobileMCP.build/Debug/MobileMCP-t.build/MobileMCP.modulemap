@@ -1,0 +1,4 @@
+module MobileMCP {
+header "MobileMCP-Swift.h"
+export *
+}
