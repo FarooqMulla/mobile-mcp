@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="dev.mobileagents.mcp.MobileMCPTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-01T18:49:41.235Z" hostname="Farooqs-MS-MacBook-Pro.local" time="0.031">
-  <properties/>
-  <testcase name="executesInProcessMCPProtocolLifecycle()" classname="dev.mobileagents.mcp.MobileMCPTest" time="0.028"/>
-  <testcase name="managesResourceSubscriptionsAndBlocksTraversal()" classname="dev.mobileagents.mcp.MobileMCPTest" time="0.001"/>
-  <testcase name="enforcesOSPermissionsAndRequiredArguments()" classname="dev.mobileagents.mcp.MobileMCPTest" time="0.001"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>
